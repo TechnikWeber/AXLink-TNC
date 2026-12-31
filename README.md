@@ -10,6 +10,7 @@
   <img alt="Firmware: F4HWN v7 and Labs v6.3.0" src="https://img.shields.io/badge/firmware-F4HWN%20v7%20%7C%20Labs%20v6.3.0-blue">
   <img alt="Protocol: KISS" src="https://img.shields.io/badge/protocol-KISS-informational">
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"></a>
+  <a href="https://discord.gg/KsQeNTcgbB"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 <p>
